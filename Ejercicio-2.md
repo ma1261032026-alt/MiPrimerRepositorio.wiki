@@ -1,4 +1,4 @@
-Ejercicio 2: Terminal de Cobro Seguro
+Ejercicio 2: Cobro Seguro
 
 ​Objetivo:
 ​Crear un sistema de facturación con precisión bancaria y manejo de errores mediante el uso de tipos de datos financieros.
