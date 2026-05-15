@@ -4,7 +4,7 @@ Ejercicio 3: Sensor Industrial
 ​
 Lógica Técnica:
 
-Estructura de Control: Uso de match-case (Python 3.10+) para detectar puntos críticos (0°C y 100°C).
+Estructura de Control: Uso de match-case para detectar puntos críticos (0°C y 100°C).
 
 ​Clasificación Dinámica: Operador ternario para definir estados "Estable" o "Crítico" en el caso por defecto.
 
